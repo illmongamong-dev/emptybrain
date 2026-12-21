@@ -1,0 +1,11 @@
+.gamja { display: block; }
+
+img {
+    display: block;
+    margin-top: 60px;
+}
+
+@media screen and (max-width: 600px) {
+    .least,
+    .most { display: block; }
+}
